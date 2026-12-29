@@ -24,14 +24,8 @@ onMounted(() => {
 
 <template>
   <div>
-    <div
-      ref="blocklyDiv"
-      class="blocklyDiv"
-    />
-    <xml
-      ref="blocklyToolbox"
-      style="display: none"
-    >
+    <div ref="blocklyDiv" class="blocklyDiv" />
+    <xml ref="blocklyToolbox" style="display: none">
       <slot />
     </xml>
   </div>

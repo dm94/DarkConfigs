@@ -61,7 +61,10 @@ onUnmounted(() => {
 </script>
 
 <template>
-  <div ref="dropdownRef" class="relative inline-block text-left language-dropdown">
+  <div
+    ref="dropdownRef"
+    class="relative inline-block text-left language-dropdown"
+  >
     <button
       @click="toggleDropdown"
       class="inline-flex items-center justify-center w-full px-3 py-2 text-sm font-medium text-gray-700 bg-white border border-gray-300 rounded-md shadow-sm hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 dark:bg-neutral-700 dark:text-white dark:border-neutral-600 dark:hover:bg-neutral-600"
@@ -101,7 +104,8 @@ onUnmounted(() => {
           @click="changeLanguage(language.code)"
           class="flex items-center w-full px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-gray-900 dark:text-white dark:hover:bg-neutral-600"
           :class="{
-            'bg-gray-100 text-gray-900 dark:bg-neutral-600': language.code === locale,
+            'bg-gray-100 text-gray-900 dark:bg-neutral-600':
+              language.code === locale,
           }"
           role="menuitem"
         >

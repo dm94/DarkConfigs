@@ -196,11 +196,7 @@ const generateCode = () => {
       </button>
       <pre class="bg-gray-100 p-1">{{ code }}</pre>
     </div>
-    <BlocklyComponent
-      id="blockly2"
-      ref="blocky"
-      :options="options"
-    />
+    <BlocklyComponent id="blockly2" ref="blocky" :options="options" />
   </div>
 </template>
 <style>
