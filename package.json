@@ -16,7 +16,7 @@
     "@giscus/vue": "^3.1.1",
     "blockly": "^13.4.0",
     "vue": "^3.5.44",
-    "vue-i18n": "^11.4.16",
+    "vue-i18n": "^11.4.22",
     "vue-router": "^5.4.0"
   },
   "devDependencies": {
@@ -34,7 +34,7 @@
     "postcss": "^8.5.32",
     "tailwindcss": "^4.3.5",
     "typescript": "~6.0.3",
-    "vite": "^8.3.5",
+    "vite": "^8.3.7",
     "vitest": "^5.1.0",
     "vue-tsc": "^3.3.14"
   },
