@@ -6,7 +6,7 @@
 import { onMounted, ref, shallowRef } from "vue";
 import * as Blockly from "blockly";
 
-const props = defineProps(["options"]);
+const props = defineProps<{ options?: Record<string, any> }>();
 const blocklyToolbox = ref();
 const blocklyDiv = ref();
 const workspace = shallowRef();

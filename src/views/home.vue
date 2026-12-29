@@ -100,7 +100,7 @@ const updateOrderBy = async () => {
     <div id="orderby-part"
       class="ml-auto w-48 block appearance-none bg-gray-200 border border-gray-200 text-gray-700 rounded leading-tight focus:outline-none focus:bg-white focus:border-gray-500">
       <select id="orderby" class="bg-transparent p-1 w-full" v-model="orderByValue" @change="updateOrderBy">
-        <i18n-t v-for="order in Object.keys(OrderByRequest)" tag="option" keypath="home.orderby"
+        <i18n-t v-for="order in Object.keys(OrderByRequest)" :key="order" tag="option" keypath="home.orderby"
           :value="OrderByRequest[order as keyof typeof OrderByRequest]">
           <template #type>
             {{ t(`home.orderbyTypes.${order.toLowerCase()}`) }}
